@@ -1,1 +1,0 @@
-python3 cron_guard.py --retries 3 --timeout 10 -- ./backup.sh
